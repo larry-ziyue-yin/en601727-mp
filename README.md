@@ -16,7 +16,7 @@ This repository holds the benchmark, the synthesizers and the results of the fin
 
 ## The benchmark
 
-A program is a chain of up to five of ten effects (three filters and shelves, a peaking equalizer, compressor, limiter, gain, reverb, distortion), rendered with [Pedalboard](https://github.com/spotify/pedalboard). A task gives three example clips before and after a hidden chain. A synthesizer returns a program, and a judge renders it on ten hidden clips by other speakers or sources: it passes if its outputs match the hidden chain's within an average MR-STFT distance of 0.13 and an average SI-SDR of at least 25.7 dB. The generator keeps a random chain only if every step matters: no step does nothing, and none can be absorbed by refitting the others.
+A program is a chain of up to five of ten effects (high-pass and low-pass filter, low and high shelf, peaking equalizer, compressor, limiter, gain, reverb, distortion), rendered with [Pedalboard](https://github.com/spotify/pedalboard). A task gives three example clips before and after a hidden chain. A synthesizer returns a program, and a judge renders it on ten hidden clips by other speakers or sources: it passes if its outputs match the hidden chain's within an average MR-STFT distance of 0.13 and an average SI-SDR of at least 25.7 dB. The generator keeps a random chain only if every step matters: no step does nothing, and none can be absorbed by refitting the others.
 
 | set | tasks | file |
 |---|---|---|
