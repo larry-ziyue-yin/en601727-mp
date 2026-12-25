@@ -1,0 +1,16 @@
+[project]
+name = "voxpbe"
+version = "1.0.0"
+description = "Programming by example for audio effect chains: benchmark and synthesizers"
+requires-python = ">=3.12"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["voxpbe*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

@@ -1,0 +1,98 @@
+{
+ "speech_test": {
+  "1": {
+   "drawn": 120,
+   "kept": 105,
+   "does nothing": 15,
+   "absorbed after refitting": 0
+  },
+  "2": {
+   "drawn": 160,
+   "kept": 114,
+   "does nothing": 26,
+   "absorbed after refitting": 20
+  },
+  "3": {
+   "drawn": 200,
+   "kept": 111,
+   "does nothing": 52,
+   "absorbed after refitting": 37
+  },
+  "4": {
+   "drawn": 340,
+   "kept": 105,
+   "does nothing": 133,
+   "absorbed after refitting": 102
+  },
+  "5": {
+   "drawn": 480,
+   "kept": 104,
+   "does nothing": 201,
+   "absorbed after refitting": 175
+  }
+ },
+ "speech_dev": {
+  "1": {
+   "drawn": 72,
+   "kept": 64,
+   "does nothing": 8,
+   "absorbed after refitting": 0
+  },
+  "2": {
+   "drawn": 144,
+   "kept": 99,
+   "does nothing": 33,
+   "absorbed after refitting": 12
+  },
+  "3": {
+   "drawn": 144,
+   "kept": 69,
+   "does nothing": 39,
+   "absorbed after refitting": 36
+  },
+  "4": {
+   "drawn": 216,
+   "kept": 73,
+   "does nothing": 79,
+   "absorbed after refitting": 64
+  },
+  "5": {
+   "drawn": 312,
+   "kept": 67,
+   "does nothing": 132,
+   "absorbed after refitting": 113
+  }
+ },
+ "nonspeech_test": {
+  "1": {
+   "drawn": 120,
+   "kept": 102,
+   "does nothing": 18,
+   "absorbed after refitting": 0
+  },
+  "2": {
+   "drawn": 120,
+   "kept": 72,
+   "does nothing": 31,
+   "absorbed after refitting": 17
+  },
+  "3": {
+   "drawn": 180,
+   "kept": 63,
+   "does nothing": 55,
+   "absorbed after refitting": 62
+  },
+  "4": {
+   "drawn": 320,
+   "kept": 68,
+   "does nothing": 179,
+   "absorbed after refitting": 73
+  },
+  "5": {
+   "drawn": 408,
+   "kept": 64,
+   "does nothing": 220,
+   "absorbed after refitting": 124
+  }
+ }
+}

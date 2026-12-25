@@ -1,0 +1,21 @@
+name: voxpbe
+channels: [conda-forge]
+dependencies:
+  - python=3.12
+  - numpy=2.5.4
+  - scipy=1.18.1
+  - matplotlib-base=3.11.2
+  - pysoundfile=0.14.0
+  - librosa=1.0.0
+  - soxr-python=1.1.0
+  - requests
+  - pytest
+  - pip
+  - pip:
+      - pedalboard==0.9.26      # the renderer: the tasks' checksums hold for this version
+      - cma==4.5.0
+      - pyloudnorm==0.2.0
+      - auraloss==0.4.0
+      - torch==2.15.0           # the CPU build is enough
+      - anthropic[bedrock]==2.5.0
+      - -e .

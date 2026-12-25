@@ -1,0 +1,2242 @@
+{
+ "speech": {
+  "tasks": 500,
+  "passes": {
+   "no_list@6750": {
+    "by_length": [
+     100.0,
+     28.67,
+     0.33,
+     0.0,
+     0.0
+    ],
+    "all": 129.0,
+    "ci": [
+     110.7,
+     148.0
+    ]
+   },
+   "no_list@13500": {
+    "by_length": [
+     100.0,
+     96.0,
+     64.33,
+     7.33,
+     0.0
+    ],
+    "all": 267.67,
+    "ci": [
+     246.3,
+     288.7
+    ]
+   },
+   "no_list@27000": {
+    "by_length": [
+     100.0,
+     99.0,
+     86.0,
+     49.0,
+     15.0
+    ],
+    "all": 349.0,
+    "ci": [
+     330.0,
+     367.3
+    ]
+   },
+   "no_list@40500": {
+    "by_length": [
+     100.0,
+     99.0,
+     88.67,
+     59.0,
+     35.0
+    ],
+    "all": 381.67,
+    "ci": [
+     365.0,
+     398.0
+    ]
+   },
+   "no_list@54000": {
+    "by_length": [
+     100.0,
+     100.0,
+     90.33,
+     61.0,
+     39.33
+    ],
+    "all": 390.67,
+    "ci": [
+     374.3,
+     406.7
+    ]
+   },
+   "no_list": {
+    "by_length": [
+     100.0,
+     100.0,
+     90.33,
+     61.0,
+     39.33
+    ],
+    "all": 390.67,
+    "ci": [
+     374.3,
+     406.7
+    ]
+   },
+   "no_list, any seed": {
+    "by_length": [
+     100.0,
+     100.0,
+     95.0,
+     81.0,
+     58.0
+    ],
+    "all": 434.0,
+    "ci": [
+     419.0,
+     448.0
+    ]
+   },
+   "detector_speech@6750": {
+    "by_length": [
+     100.0,
+     96.0,
+     1.33,
+     1.0,
+     0.0
+    ],
+    "all": 198.33,
+    "ci": [
+     176.7,
+     219.3
+    ]
+   },
+   "detector_speech@13500": {
+    "by_length": [
+     100.0,
+     98.0,
+     77.0,
+     12.67,
+     2.67
+    ],
+    "all": 290.33,
+    "ci": [
+     269.0,
+     311.0
+    ]
+   },
+   "detector_speech@27000": {
+    "by_length": [
+     100.0,
+     98.67,
+     92.33,
+     59.0,
+     28.0
+    ],
+    "all": 378.0,
+    "ci": [
+     360.3,
+     394.7
+    ]
+   },
+   "detector_speech@40500": {
+    "by_length": [
+     100.0,
+     100.0,
+     94.33,
+     67.33,
+     40.67
+    ],
+    "all": 402.33,
+    "ci": [
+     386.3,
+     418.0
+    ]
+   },
+   "detector_speech@54000": {
+    "by_length": [
+     100.0,
+     100.0,
+     95.0,
+     71.67,
+     43.33
+    ],
+    "all": 410.0,
+    "ci": [
+     394.7,
+     424.7
+    ]
+   },
+   "detector_speech": {
+    "by_length": [
+     100.0,
+     100.0,
+     95.0,
+     71.67,
+     43.33
+    ],
+    "all": 410.0,
+    "ci": [
+     394.7,
+     424.7
+    ]
+   },
+   "detector_speech, any seed": {
+    "by_length": [
+     100.0,
+     100.0,
+     97.0,
+     86.0,
+     58.0
+    ],
+    "all": 441.0,
+    "ci": [
+     426.0,
+     455.0
+    ]
+   },
+   "detector_both@6750": {
+    "by_length": [
+     100.0,
+     97.0,
+     1.67,
+     1.0,
+     0.0
+    ],
+    "all": 199.67,
+    "ci": [
+     177.7,
+     220.7
+    ]
+   },
+   "detector_both@13500": {
+    "by_length": [
+     100.0,
+     99.0,
+     76.67,
+     14.67,
+     0.67
+    ],
+    "all": 291.0,
+    "ci": [
+     269.7,
+     311.7
+    ]
+   },
+   "detector_both@27000": {
+    "by_length": [
+     100.0,
+     99.67,
+     90.67,
+     64.33,
+     25.33
+    ],
+    "all": 380.0,
+    "ci": [
+     363.0,
+     396.3
+    ]
+   },
+   "detector_both@40500": {
+    "by_length": [
+     100.0,
+     100.0,
+     93.67,
+     69.67,
+     41.33
+    ],
+    "all": 404.67,
+    "ci": [
+     389.0,
+     419.7
+    ]
+   },
+   "detector_both@54000": {
+    "by_length": [
+     100.0,
+     100.0,
+     94.33,
+     74.0,
+     45.33
+    ],
+    "all": 413.67,
+    "ci": [
+     398.7,
+     428.0
+    ]
+   },
+   "detector_both": {
+    "by_length": [
+     100.0,
+     100.0,
+     94.33,
+     74.0,
+     45.33
+    ],
+    "all": 413.67,
+    "ci": [
+     398.7,
+     428.0
+    ]
+   },
+   "detector_both, any seed": {
+    "by_length": [
+     100.0,
+     100.0,
+     98.0,
+     88.0,
+     60.0
+    ],
+    "all": 446.0,
+    "ci": [
+     432.0,
+     459.0
+    ]
+   },
+   "exact_list@6750": {
+    "by_length": [
+     100.0,
+     97.67,
+     1.67,
+     1.0,
+     0.0
+    ],
+    "all": 200.33,
+    "ci": [
+     178.7,
+     221.7
+    ]
+   },
+   "exact_list@13500": {
+    "by_length": [
+     100.0,
+     99.67,
+     84.0,
+     41.0,
+     1.67
+    ],
+    "all": 326.33,
+    "ci": [
+     306.3,
+     346.0
+    ]
+   },
+   "exact_list@27000": {
+    "by_length": [
+     100.0,
+     99.67,
+     92.33,
+     73.0,
+     38.67
+    ],
+    "all": 403.67,
+    "ci": [
+     388.0,
+     418.3
+    ]
+   },
+   "exact_list@40500": {
+    "by_length": [
+     100.0,
+     100.0,
+     95.0,
+     78.0,
+     48.67
+    ],
+    "all": 421.67,
+    "ci": [
+     407.3,
+     435.3
+    ]
+   },
+   "exact_list@54000": {
+    "by_length": [
+     100.0,
+     100.0,
+     95.33,
+     80.33,
+     50.67
+    ],
+    "all": 426.33,
+    "ci": [
+     412.0,
+     440.0
+    ]
+   },
+   "exact_list": {
+    "by_length": [
+     100.0,
+     100.0,
+     95.33,
+     80.33,
+     50.67
+    ],
+    "all": 426.33,
+    "ci": [
+     412.0,
+     440.0
+    ]
+   },
+   "exact_list, any seed": {
+    "by_length": [
+     100.0,
+     100.0,
+     98.0,
+     90.0,
+     66.0
+    ],
+    "all": 454.0,
+    "ci": [
+     441.0,
+     466.0
+    ]
+   },
+   "llm_qwen35": {
+    "by_length": [
+     91.0,
+     55.0,
+     22.0,
+     4.0,
+     1.0
+    ],
+    "all": 173.0,
+    "ci": [
+     152.0,
+     194.0
+    ]
+   },
+   "llm_sonnet46": {
+    "by_length": [
+     93.0,
+     76.0,
+     36.0,
+     9.0,
+     1.0
+    ],
+    "all": 215.0,
+    "ci": [
+     194.0,
+     236.0
+    ]
+   },
+   "llm_qwen35_list": {
+    "by_length": [
+     93.0,
+     80.0,
+     37.0,
+     11.0,
+     2.0
+    ],
+    "all": 223.0,
+    "ci": [
+     201.0,
+     245.0
+    ]
+   },
+   "true_structure": {
+    "by_length": [
+     100.0,
+     100.0,
+     98.0,
+     92.0,
+     78.0
+    ],
+    "all": 468.0,
+    "ci": [
+     457.0,
+     478.0
+    ]
+   }
+  },
+  "comparisons": {
+   "exact_list vs no_list": {
+    "passes": [
+     426.33,
+     390.67
+    ],
+    "ahead": [
+     82,
+     22
+    ],
+    "p": 2.568301969799616e-09
+   },
+   "detector_speech vs no_list": {
+    "passes": [
+     410.0,
+     390.67
+    ],
+    "ahead": [
+     64,
+     29
+    ],
+    "p": 0.00036579567696276875
+   },
+   "exact_list vs detector_speech": {
+    "passes": [
+     426.33,
+     410.0
+    ],
+    "ahead": [
+     50,
+     25
+    ],
+    "p": 0.0052282430040142824
+   },
+   "detector_both vs no_list": {
+    "passes": [
+     413.67,
+     390.67
+    ],
+    "ahead": [
+     71,
+     31
+    ],
+    "p": 9.307650827247335e-05
+   },
+   "llm_qwen35_list vs llm_qwen35": {
+    "passes": [
+     223.0,
+     173.0
+    ],
+    "ahead": [
+     64,
+     14
+    ],
+    "p": 8.582179419760152e-09
+   },
+   "llm_sonnet46 vs llm_qwen35": {
+    "passes": [
+     215.0,
+     173.0
+    ],
+    "ahead": [
+     59,
+     17
+    ],
+    "p": 1.3968718113140024e-06
+   },
+   "detector_speech vs llm_sonnet46": {
+    "passes": [
+     410.0,
+     215.0
+    ],
+    "ahead": [
+     229,
+     7
+    ],
+    "p": 1.3812134050232687e-58
+   },
+   "no_list vs llm_sonnet46": {
+    "passes": [
+     390.67,
+     215.0
+    ],
+    "ahead": [
+     223,
+     11
+    ],
+    "p": 1.731209572428393e-52
+   },
+   "detector_speech vs no_list at 27,000": {
+    "passes": [
+     378.0,
+     349.0
+    ],
+    "ahead": [
+     79,
+     23
+    ],
+    "p": 2.2820957834873613e-08
+   },
+   "exact_list vs no_list at 27,000": {
+    "passes": [
+     403.67,
+     349.0
+    ],
+    "ahead": [
+     105,
+     17
+    ],
+    "p": 1.147456213322144e-16
+   }
+  },
+  "comparisons, four or five steps": {
+   "exact_list vs no_list": {
+    "passes": [
+     131.0,
+     100.33
+    ],
+    "ahead": [
+     71,
+     20
+    ],
+    "p": 7.245373680789234e-08
+   },
+   "detector_speech vs no_list": {
+    "passes": [
+     115.0,
+     100.33
+    ],
+    "ahead": [
+     53,
+     28
+    ],
+    "p": 0.007275502036308497
+   },
+   "exact_list vs detector_speech": {
+    "passes": [
+     131.0,
+     115.0
+    ],
+    "ahead": [
+     48,
+     23
+    ],
+    "p": 0.004065116124638666
+   },
+   "detector_both vs no_list": {
+    "passes": [
+     119.33,
+     100.33
+    ],
+    "ahead": [
+     61,
+     28
+    ],
+    "p": 0.0006102590502807981
+   },
+   "llm_qwen35_list vs llm_qwen35": {
+    "passes": [
+     13.0,
+     5.0
+    ],
+    "ahead": [
+     10,
+     2
+    ],
+    "p": 0.03857421875
+   },
+   "llm_sonnet46 vs llm_qwen35": {
+    "passes": [
+     10.0,
+     5.0
+    ],
+    "ahead": [
+     10,
+     5
+    ],
+    "p": 0.3017578125
+   },
+   "detector_speech vs llm_sonnet46": {
+    "passes": [
+     115.0,
+     10.0
+    ],
+    "ahead": [
+     137,
+     3
+    ],
+    "p": 6.564099930151443e-37
+   },
+   "no_list vs llm_sonnet46": {
+    "passes": [
+     100.33,
+     10.0
+    ],
+    "ahead": [
+     132,
+     5
+    ],
+    "p": 4.4544748407127356e-33
+   }
+  },
+  "gap closed": {
+   "detector_speech": {
+    "percent": 54.2,
+    "ci": [
+     30,
+     76
+    ]
+   },
+   "detector_both": {
+    "percent": 64.5,
+    "ci": [
+     41,
+     89
+    ]
+   }
+  },
+  "evaluations": {
+   "no_list": 22558,
+   "detector_speech": 19112,
+   "detector_both": 19083,
+   "exact_list": 17148
+  },
+  "core-hours per seed": {
+   "no_list": 742,
+   "detector_speech": 622,
+   "detector_both": 593,
+   "exact_list": 630
+  },
+  "single fits of the true structure": [
+   351,
+   365,
+   365,
+   342,
+   360
+  ],
+  "lists": {
+   "speech": {
+    "list size": 3.82,
+    "true size": 2.93,
+    "recall": 0.972,
+    "precision": 0.746,
+    "wrong per task": 0.97,
+    "tasks missing an effect": 36,
+    "recall by effect": {
+     "test": {
+      "compressor": 0.98,
+      "distortion": 0.97,
+      "gain": 0.97,
+      "high_shelf": 0.94,
+      "hpf": 0.98,
+      "limiter": 0.98,
+      "low_shelf": 0.93,
+      "lpf": 1.0,
+      "peak": 0.96,
+      "reverb": 1.0
+     }
+    },
+    "complete lists": {
+     "passes": [
+      392.33,
+      373.0
+     ],
+     "ahead": [
+      57,
+      23
+     ],
+     "p": 0.00018311656412975104
+    },
+    "incomplete lists": {
+     "passes": [
+      17.67,
+      17.67
+     ],
+     "ahead": [
+      7,
+      6
+     ],
+     "p": 1.0
+    }
+   },
+   "both": {
+    "list size": 3.72,
+    "true size": 2.93,
+    "recall": 0.976,
+    "precision": 0.769,
+    "wrong per task": 0.86,
+    "tasks missing an effect": 34,
+    "recall by effect": {
+     "test": {
+      "compressor": 0.96,
+      "distortion": 1.0,
+      "gain": 0.95,
+      "high_shelf": 0.99,
+      "hpf": 0.98,
+      "limiter": 0.98,
+      "low_shelf": 0.92,
+      "lpf": 1.0,
+      "peak": 0.97,
+      "reverb": 1.0
+     }
+    },
+    "complete lists": {
+     "passes": [
+      394.0,
+      370.33
+     ],
+     "ahead": [
+      63,
+      23
+     ],
+     "p": 1.876279690007309e-05
+    },
+    "incomplete lists": {
+     "passes": [
+      19.67,
+      20.33
+     ],
+     "ahead": [
+      8,
+      8
+     ],
+     "p": 1.0
+    }
+   }
+  },
+  "accepted programs": {
+   "no_list": {
+    "accepted": 1172,
+    "same": 629,
+    "other effects": 206,
+    "other order": 214,
+    "extra steps": 92,
+    "fewer steps": 31,
+    "percent different": 46.3,
+    "percent different, canonical": 31.3,
+    "runs matching the examples": 1148,
+    "of these passed": 1136
+   },
+   "detector_speech": {
+    "accepted": 1230,
+    "same": 670,
+    "other order": 269,
+    "other effects": 152,
+    "extra steps": 107,
+    "fewer steps": 32,
+    "percent different": 45.5,
+    "percent different, canonical": 27.6,
+    "runs matching the examples": 1194,
+    "of these passed": 1185
+   },
+   "detector_both": {
+    "accepted": 1241,
+    "same": 688,
+    "other order": 258,
+    "other effects": 147,
+    "extra steps": 107,
+    "fewer steps": 41,
+    "percent different": 44.6,
+    "percent different, canonical": 27.5,
+    "runs matching the examples": 1196,
+    "of these passed": 1184
+   },
+   "exact_list": {
+    "accepted": 1279,
+    "same": 727,
+    "other order": 295,
+    "other effects": 86,
+    "extra steps": 128,
+    "fewer steps": 43,
+    "percent different": 43.2,
+    "percent different, canonical": 25.3,
+    "runs matching the examples": 1250,
+    "of these passed": 1244
+   }
+  },
+  "language models": {
+   "llm_qwen35": {
+    "evaluations": 3353,
+    "rounds": 3.91,
+    "output tokens": 18679,
+    "program lacks an effect": [
+     11,
+     232
+    ],
+    "program has every effect": [
+     71,
+     168
+    ]
+   },
+   "llm_sonnet46": {
+    "evaluations": 3610,
+    "rounds": 3.7,
+    "output tokens": 5191,
+    "program lacks an effect": [
+     31,
+     249
+    ],
+    "program has every effect": [
+     91,
+     151
+    ]
+   },
+   "llm_qwen35_list": {
+    "evaluations": 3057,
+    "rounds": 3.5,
+    "output tokens": 15770,
+    "program lacks an effect": [
+     12,
+     140
+    ],
+    "program has every effect": [
+     118,
+     260
+    ]
+   }
+  },
+  "thresholds": {
+   "mrstft": [
+    0.05,
+    0.08,
+    0.13,
+    0.25,
+    0.5,
+    1.0,
+    1.2
+   ],
+   "si_sdr": [
+    35.0,
+    30.0,
+    25.7,
+    20.0,
+    15.0,
+    10.0,
+    9.0
+   ],
+   "no_list": {
+    "seeds": 3,
+    "all": [
+     278.0,
+     329.67,
+     390.67,
+     469.0,
+     496.67,
+     500.0,
+     500.0
+    ],
+    "four or five steps": [
+     27.0,
+     58.67,
+     100.33,
+     170.0,
+     196.67,
+     200.0,
+     200.0
+    ]
+   },
+   "detector_speech": {
+    "seeds": 3,
+    "all": [
+     289.0,
+     343.33,
+     410.0,
+     474.33,
+     497.33,
+     499.67,
+     499.67
+    ],
+    "four or five steps": [
+     33.33,
+     63.67,
+     115.0,
+     174.33,
+     197.33,
+     199.67,
+     199.67
+    ]
+   },
+   "exact_list": {
+    "seeds": 3,
+    "all": [
+     303.33,
+     357.0,
+     426.33,
+     479.33,
+     496.67,
+     500.0,
+     500.0
+    ],
+    "four or five steps": [
+     43.0,
+     75.0,
+     131.0,
+     179.33,
+     196.67,
+     200.0,
+     200.0
+    ]
+   },
+   "llm_qwen35": {
+    "seeds": 1,
+    "all": [
+     129.0,
+     149.0,
+     173.0,
+     254.0,
+     367.0,
+     460.0,
+     472.0
+    ],
+    "four or five steps": [
+     3.0,
+     4.0,
+     5.0,
+     30.0,
+     94.0,
+     162.0,
+     173.0
+    ]
+   },
+   "llm_sonnet46": {
+    "seeds": 1,
+    "all": [
+     155.0,
+     181.0,
+     215.0,
+     284.0,
+     392.0,
+     469.0,
+     475.0
+    ],
+    "four or five steps": [
+     2.0,
+     4.0,
+     10.0,
+     42.0,
+     114.0,
+     174.0,
+     177.0
+    ]
+   },
+   "llm_qwen35_list": {
+    "seeds": 1,
+    "all": [
+     169.0,
+     192.0,
+     223.0,
+     289.0,
+     408.0,
+     477.0,
+     481.0
+    ],
+    "four or five steps": [
+     2.0,
+     5.0,
+     13.0,
+     40.0,
+     126.0,
+     178.0,
+     182.0
+    ]
+   },
+   "detector_speech vs no_list, p": [
+    0.179671070794672,
+    0.0755305592306964,
+    0.00036579567696276875,
+    0.16897782228771874,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "exact_list vs no_list, p": [
+    3.791880632913345e-05,
+    0.00015041858615999766,
+    2.568301969799616e-09,
+    0.008641499683281734,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "order": {
+   "usual order": {
+    "tasks": [
+     100,
+     75,
+     44,
+     20,
+     7
+    ],
+    "passes": {
+     "no_list": [
+      100.0,
+      75.0,
+      37.67,
+      11.0,
+      2.67
+     ],
+     "detector_speech": [
+      100.0,
+      75.0,
+      39.67,
+      13.33,
+      2.67
+     ],
+     "exact_list": [
+      100.0,
+      75.0,
+      40.33,
+      15.0,
+      2.33
+     ],
+     "llm_sonnet46": [
+      93.0,
+      64.0,
+      24.0,
+      6.0,
+      0.0
+     ]
+    },
+    "exact_list vs no_list": {
+     "passes": [
+      232.67,
+      226.33
+     ],
+     "ahead": [
+      14,
+      7
+     ],
+     "p": 0.18924713134765625
+    },
+    "detector_speech vs no_list": {
+     "passes": [
+      230.67,
+      226.33
+     ],
+     "ahead": [
+      12,
+      4
+     ],
+     "p": 0.076812744140625
+    }
+   },
+   "other orders": {
+    "tasks": [
+     0,
+     25,
+     56,
+     80,
+     93
+    ],
+    "passes": {
+     "no_list": [
+      0.0,
+      25.0,
+      52.67,
+      50.0,
+      36.67
+     ],
+     "detector_speech": [
+      0.0,
+      25.0,
+      55.33,
+      58.33,
+      40.67
+     ],
+     "exact_list": [
+      0.0,
+      25.0,
+      55.0,
+      65.33,
+      48.33
+     ],
+     "llm_sonnet46": [
+      0.0,
+      12.0,
+      12.0,
+      3.0,
+      1.0
+     ]
+    },
+    "exact_list vs no_list": {
+     "passes": [
+      193.67,
+      164.33
+     ],
+     "ahead": [
+      68,
+      15
+     ],
+     "p": 3.1961254620309685e-09
+    },
+    "detector_speech vs no_list": {
+     "passes": [
+      179.33,
+      164.33
+     ],
+     "ahead": [
+      52,
+      25
+     ],
+     "p": 0.0027990538772776244
+    }
+   }
+  }
+ },
+ "nonspeech": {
+  "tasks": 300,
+  "passes": {
+   "no_list@6750": {
+    "by_length": [
+     60.0,
+     21.33,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "all": 81.33,
+    "ci": [
+     67.3,
+     96.3
+    ]
+   },
+   "no_list@13500": {
+    "by_length": [
+     60.0,
+     54.67,
+     43.0,
+     2.0,
+     2.0
+    ],
+    "all": 161.67,
+    "ci": [
+     145.7,
+     178.0
+    ]
+   },
+   "no_list@27000": {
+    "by_length": [
+     60.0,
+     57.33,
+     49.67,
+     31.33,
+     8.0
+    ],
+    "all": 206.33,
+    "ci": [
+     192.0,
+     220.3
+    ]
+   },
+   "no_list@40500": {
+    "by_length": [
+     60.0,
+     57.67,
+     51.67,
+     35.33,
+     14.67
+    ],
+    "all": 219.33,
+    "ci": [
+     206.0,
+     232.3
+    ]
+   },
+   "no_list@54000": {
+    "by_length": [
+     60.0,
+     58.0,
+     53.33,
+     37.67,
+     18.67
+    ],
+    "all": 227.67,
+    "ci": [
+     214.7,
+     240.0
+    ]
+   },
+   "no_list": {
+    "by_length": [
+     60.0,
+     58.0,
+     53.33,
+     37.67,
+     18.67
+    ],
+    "all": 227.67,
+    "ci": [
+     214.7,
+     240.0
+    ]
+   },
+   "no_list, any seed": {
+    "by_length": [
+     60.0,
+     59.0,
+     58.0,
+     43.0,
+     33.0
+    ],
+    "all": 253.0,
+    "ci": [
+     241.0,
+     265.0
+    ]
+   },
+   "detector_speech@6750": {
+    "by_length": [
+     59.0,
+     56.0,
+     3.0,
+     0.0,
+     0.0
+    ],
+    "all": 118.0,
+    "ci": [
+     102.0,
+     134.3
+    ]
+   },
+   "detector_speech@13500": {
+    "by_length": [
+     60.0,
+     56.67,
+     40.33,
+     3.67,
+     2.33
+    ],
+    "all": 163.0,
+    "ci": [
+     147.0,
+     179.3
+    ]
+   },
+   "detector_speech@27000": {
+    "by_length": [
+     60.0,
+     57.67,
+     45.67,
+     25.33,
+     10.0
+    ],
+    "all": 198.67,
+    "ci": [
+     184.7,
+     213.0
+    ]
+   },
+   "detector_speech@40500": {
+    "by_length": [
+     60.0,
+     57.67,
+     49.0,
+     30.67,
+     14.33
+    ],
+    "all": 211.67,
+    "ci": [
+     198.3,
+     225.0
+    ]
+   },
+   "detector_speech@54000": {
+    "by_length": [
+     60.0,
+     57.67,
+     49.67,
+     33.0,
+     16.0
+    ],
+    "all": 216.33,
+    "ci": [
+     203.0,
+     229.7
+    ]
+   },
+   "detector_speech": {
+    "by_length": [
+     60.0,
+     57.67,
+     49.67,
+     33.0,
+     16.0
+    ],
+    "all": 216.33,
+    "ci": [
+     203.0,
+     229.7
+    ]
+   },
+   "detector_speech, any seed": {
+    "by_length": [
+     60.0,
+     59.0,
+     58.0,
+     43.0,
+     25.0
+    ],
+    "all": 245.0,
+    "ci": [
+     232.0,
+     258.0
+    ]
+   },
+   "detector_nonspeech@6750": {
+    "by_length": [
+     60.0,
+     55.0,
+     3.0,
+     0.0,
+     0.0
+    ],
+    "all": 118.0,
+    "ci": [
+     101.7,
+     134.7
+    ]
+   },
+   "detector_nonspeech@13500": {
+    "by_length": [
+     60.0,
+     56.33,
+     41.33,
+     7.33,
+     2.67
+    ],
+    "all": 167.67,
+    "ci": [
+     151.3,
+     184.0
+    ]
+   },
+   "detector_nonspeech@27000": {
+    "by_length": [
+     60.0,
+     57.33,
+     48.67,
+     36.67,
+     14.0
+    ],
+    "all": 216.67,
+    "ci": [
+     202.7,
+     230.3
+    ]
+   },
+   "detector_nonspeech@40500": {
+    "by_length": [
+     60.0,
+     57.33,
+     50.67,
+     41.67,
+     20.33
+    ],
+    "all": 230.0,
+    "ci": [
+     217.3,
+     242.3
+    ]
+   },
+   "detector_nonspeech@54000": {
+    "by_length": [
+     60.0,
+     57.33,
+     51.67,
+     44.33,
+     23.33
+    ],
+    "all": 236.67,
+    "ci": [
+     224.7,
+     248.7
+    ]
+   },
+   "detector_nonspeech": {
+    "by_length": [
+     60.0,
+     57.33,
+     51.67,
+     44.33,
+     23.33
+    ],
+    "all": 236.67,
+    "ci": [
+     224.7,
+     248.7
+    ]
+   },
+   "detector_nonspeech, any seed": {
+    "by_length": [
+     60.0,
+     58.0,
+     57.0,
+     52.0,
+     34.0
+    ],
+    "all": 261.0,
+    "ci": [
+     249.0,
+     272.0
+    ]
+   },
+   "detector_both@6750": {
+    "by_length": [
+     60.0,
+     55.67,
+     3.67,
+     0.0,
+     0.0
+    ],
+    "all": 119.33,
+    "ci": [
+     103.3,
+     135.7
+    ]
+   },
+   "detector_both@13500": {
+    "by_length": [
+     60.0,
+     56.67,
+     40.67,
+     3.33,
+     3.0
+    ],
+    "all": 163.67,
+    "ci": [
+     147.3,
+     180.0
+    ]
+   },
+   "detector_both@27000": {
+    "by_length": [
+     60.0,
+     57.67,
+     48.33,
+     35.0,
+     15.33
+    ],
+    "all": 216.33,
+    "ci": [
+     202.7,
+     229.7
+    ]
+   },
+   "detector_both@40500": {
+    "by_length": [
+     60.0,
+     57.67,
+     51.33,
+     41.33,
+     20.0
+    ],
+    "all": 230.33,
+    "ci": [
+     217.7,
+     242.7
+    ]
+   },
+   "detector_both@54000": {
+    "by_length": [
+     60.0,
+     57.67,
+     51.67,
+     42.33,
+     22.33
+    ],
+    "all": 234.0,
+    "ci": [
+     221.3,
+     246.0
+    ]
+   },
+   "detector_both": {
+    "by_length": [
+     60.0,
+     57.67,
+     51.67,
+     42.33,
+     22.33
+    ],
+    "all": 234.0,
+    "ci": [
+     221.3,
+     246.0
+    ]
+   },
+   "detector_both, any seed": {
+    "by_length": [
+     60.0,
+     58.0,
+     57.0,
+     51.0,
+     32.0
+    ],
+    "all": 258.0,
+    "ci": [
+     246.0,
+     270.0
+    ]
+   },
+   "exact_list@6750": {
+    "by_length": [
+     60.0,
+     58.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "all": 118.0,
+    "ci": [
+     102.0,
+     134.7
+    ]
+   },
+   "exact_list@13500": {
+    "by_length": [
+     60.0,
+     59.0,
+     47.0,
+     26.33,
+     3.0
+    ],
+    "all": 195.33,
+    "ci": [
+     180.3,
+     210.3
+    ]
+   },
+   "exact_list@27000": {
+    "by_length": [
+     60.0,
+     60.0,
+     54.0,
+     39.33,
+     18.33
+    ],
+    "all": 231.67,
+    "ci": [
+     219.0,
+     244.0
+    ]
+   },
+   "exact_list@40500": {
+    "by_length": [
+     60.0,
+     60.0,
+     55.67,
+     42.67,
+     22.33
+    ],
+    "all": 240.67,
+    "ci": [
+     229.0,
+     252.0
+    ]
+   },
+   "exact_list@54000": {
+    "by_length": [
+     60.0,
+     60.0,
+     56.0,
+     45.0,
+     23.33
+    ],
+    "all": 244.33,
+    "ci": [
+     233.0,
+     255.3
+    ]
+   },
+   "exact_list": {
+    "by_length": [
+     60.0,
+     60.0,
+     56.0,
+     45.0,
+     23.33
+    ],
+    "all": 244.33,
+    "ci": [
+     233.0,
+     255.3
+    ]
+   },
+   "exact_list, any seed": {
+    "by_length": [
+     60.0,
+     60.0,
+     60.0,
+     52.0,
+     39.0
+    ],
+    "all": 271.0,
+    "ci": [
+     261.0,
+     280.0
+    ]
+   },
+   "true_structure": {
+    "by_length": [
+     60.0,
+     60.0,
+     57.0,
+     54.0,
+     48.0
+    ],
+    "all": 279.0,
+    "ci": [
+     270.0,
+     287.0
+    ]
+   }
+  },
+  "comparisons": {
+   "exact_list vs no_list": {
+    "passes": [
+     244.33,
+     227.67
+    ],
+    "ahead": [
+     51,
+     23
+    ],
+    "p": 0.0015162236642818612
+   },
+   "detector_speech vs no_list": {
+    "passes": [
+     216.33,
+     227.67
+    ],
+    "ahead": [
+     33,
+     51
+    ],
+    "p": 0.06297225703616971
+   },
+   "detector_nonspeech vs no_list": {
+    "passes": [
+     236.67,
+     227.67
+    ],
+    "ahead": [
+     45,
+     26
+    ],
+    "p": 0.03192716208321237
+   },
+   "detector_both vs no_list": {
+    "passes": [
+     234.0,
+     227.67
+    ],
+    "ahead": [
+     46,
+     31
+    ],
+    "p": 0.11001559898513336
+   },
+   "exact_list vs detector_nonspeech": {
+    "passes": [
+     244.33,
+     236.67
+    ],
+    "ahead": [
+     44,
+     34
+    ],
+    "p": 0.30816823194368076
+   },
+   "detector_speech vs no_list at 27,000": {
+    "passes": [
+     198.67,
+     206.33
+    ],
+    "ahead": [
+     36,
+     46
+    ],
+    "p": 0.32029336363801414
+   },
+   "exact_list vs no_list at 27,000": {
+    "passes": [
+     231.67,
+     206.33
+    ],
+    "ahead": [
+     63,
+     19
+    ],
+    "p": 1.1467543245820193e-06
+   }
+  },
+  "comparisons, four or five steps": {
+   "exact_list vs no_list": {
+    "passes": [
+     68.33,
+     56.33
+    ],
+    "ahead": [
+     36,
+     16
+    ],
+    "p": 0.0077874363057435225
+   },
+   "detector_speech vs no_list": {
+    "passes": [
+     49.0,
+     56.33
+    ],
+    "ahead": [
+     26,
+     35
+    ],
+    "p": 0.30567741986311836
+   },
+   "detector_nonspeech vs no_list": {
+    "passes": [
+     67.67,
+     56.33
+    ],
+    "ahead": [
+     36,
+     14
+    ],
+    "p": 0.0026021714567221466
+   },
+   "detector_both vs no_list": {
+    "passes": [
+     64.67,
+     56.33
+    ],
+    "ahead": [
+     35,
+     18
+    ],
+    "p": 0.027008317653722358
+   },
+   "exact_list vs detector_nonspeech": {
+    "passes": [
+     68.33,
+     67.67
+    ],
+    "ahead": [
+     28,
+     28
+    ],
+    "p": 1.0
+   }
+  },
+  "gap closed": {
+   "detector_speech": {
+    "percent": -68.0,
+    "ci": [
+     -212,
+     -9
+    ]
+   },
+   "detector_nonspeech": {
+    "percent": 54.0,
+    "ci": [
+     8,
+     104
+    ]
+   },
+   "detector_both": {
+    "percent": 38.0,
+    "ci": [
+     -13,
+     79
+    ]
+   }
+  },
+  "evaluations": {
+   "no_list": 22754,
+   "detector_speech": 21293,
+   "detector_nonspeech": 18744,
+   "detector_both": 18923,
+   "exact_list": 17081
+  },
+  "core-hours per seed": {
+   "no_list": 400,
+   "detector_speech": 459,
+   "detector_nonspeech": 375,
+   "detector_both": 360,
+   "exact_list": 367
+  },
+  "single fits of the true structure": [
+   219,
+   220,
+   215,
+   215,
+   209
+  ],
+  "lists": {
+   "speech": {
+    "list size": 4.4,
+    "true size": 2.95,
+    "recall": 0.907,
+    "precision": 0.608,
+    "wrong per task": 1.72,
+    "tasks missing an effect": 73,
+    "recall by effect": {
+     "test_inst": {
+      "compressor": 0.59,
+      "distortion": 0.85,
+      "gain": 1.0,
+      "high_shelf": 1.0,
+      "hpf": 0.84,
+      "limiter": 0.78,
+      "low_shelf": 0.96,
+      "lpf": 1.0,
+      "peak": 0.95,
+      "reverb": 1.0
+     },
+     "test_sfx": {
+      "compressor": 0.97,
+      "distortion": 0.43,
+      "gain": 1.0,
+      "high_shelf": 0.94,
+      "hpf": 0.97,
+      "limiter": 0.85,
+      "low_shelf": 0.96,
+      "lpf": 1.0,
+      "peak": 1.0,
+      "reverb": 1.0
+     },
+     "test_sing": {
+      "compressor": 0.91,
+      "distortion": 0.96,
+      "gain": 0.9,
+      "high_shelf": 0.92,
+      "hpf": 0.81,
+      "limiter": 0.56,
+      "low_shelf": 1.0,
+      "lpf": 1.0,
+      "peak": 1.0,
+      "reverb": 1.0
+     }
+    },
+    "complete lists": {
+     "passes": [
+      186.0,
+      186.67
+     ],
+     "ahead": [
+      22,
+      25
+     ],
+     "p": 0.7708669945730264
+    },
+    "incomplete lists": {
+     "passes": [
+      30.33,
+      41.0
+     ],
+     "ahead": [
+      11,
+      26
+     ],
+     "p": 0.020073851919732988
+    }
+   },
+   "nonspeech": {
+    "list size": 4.31,
+    "true size": 2.95,
+    "recall": 0.969,
+    "precision": 0.664,
+    "wrong per task": 1.45,
+    "tasks missing an effect": 25,
+    "recall by effect": {
+     "test_inst": {
+      "compressor": 1.0,
+      "distortion": 0.97,
+      "gain": 1.0,
+      "high_shelf": 0.85,
+      "hpf": 1.0,
+      "limiter": 0.96,
+      "low_shelf": 0.92,
+      "lpf": 1.0,
+      "peak": 0.91,
+      "reverb": 1.0
+     },
+     "test_sfx": {
+      "compressor": 1.0,
+      "distortion": 1.0,
+      "gain": 0.95,
+      "high_shelf": 0.9,
+      "hpf": 0.97,
+      "limiter": 1.0,
+      "low_shelf": 0.88,
+      "lpf": 1.0,
+      "peak": 1.0,
+      "reverb": 1.0
+     },
+     "test_sing": {
+      "compressor": 0.97,
+      "distortion": 1.0,
+      "gain": 1.0,
+      "high_shelf": 0.88,
+      "hpf": 0.96,
+      "limiter": 0.96,
+      "low_shelf": 1.0,
+      "lpf": 1.0,
+      "peak": 0.98,
+      "reverb": 1.0
+     }
+    },
+    "complete lists": {
+     "passes": [
+      223.0,
+      214.0
+     ],
+     "ahead": [
+      39,
+      21
+     ],
+     "p": 0.027340133868077935
+    },
+    "incomplete lists": {
+     "passes": [
+      13.67,
+      13.67
+     ],
+     "ahead": [
+      6,
+      5
+     ],
+     "p": 1.0
+    }
+   },
+   "both": {
+    "list size": 4.09,
+    "true size": 2.95,
+    "recall": 0.972,
+    "precision": 0.701,
+    "wrong per task": 1.22,
+    "tasks missing an effect": 23,
+    "recall by effect": {
+     "test_inst": {
+      "compressor": 1.0,
+      "distortion": 1.0,
+      "gain": 0.94,
+      "high_shelf": 0.96,
+      "hpf": 0.97,
+      "limiter": 0.93,
+      "low_shelf": 0.92,
+      "lpf": 1.0,
+      "peak": 0.93,
+      "reverb": 1.0
+     },
+     "test_sfx": {
+      "compressor": 1.0,
+      "distortion": 1.0,
+      "gain": 0.95,
+      "high_shelf": 1.0,
+      "hpf": 0.97,
+      "limiter": 1.0,
+      "low_shelf": 0.83,
+      "lpf": 1.0,
+      "peak": 0.95,
+      "reverb": 1.0
+     },
+     "test_sing": {
+      "compressor": 0.97,
+      "distortion": 1.0,
+      "gain": 0.95,
+      "high_shelf": 0.96,
+      "hpf": 0.96,
+      "limiter": 0.96,
+      "low_shelf": 1.0,
+      "lpf": 1.0,
+      "peak": 0.96,
+      "reverb": 1.0
+     }
+    },
+    "complete lists": {
+     "passes": [
+      222.67,
+      213.33
+     ],
+     "ahead": [
+      44,
+      23
+     ],
+     "p": 0.013933875024287792
+    },
+    "incomplete lists": {
+     "passes": [
+      11.33,
+      14.33
+     ],
+     "ahead": [
+      2,
+      8
+     ],
+     "p": 0.109375
+    }
+   }
+  },
+  "accepted programs": {
+   "no_list": {
+    "accepted": 683,
+    "same": 334,
+    "other effects": 164,
+    "other order": 120,
+    "extra steps": 53,
+    "fewer steps": 12,
+    "percent different": 51.1,
+    "percent different, canonical": 38.4,
+    "runs matching the examples": 688,
+    "of these passed": 654
+   },
+   "detector_speech": {
+    "accepted": 649,
+    "same": 340,
+    "other effects": 112,
+    "extra steps": 62,
+    "other order": 117,
+    "fewer steps": 18,
+    "percent different": 47.6,
+    "percent different, canonical": 32.0,
+    "runs matching the examples": 677,
+    "of these passed": 627
+   },
+   "detector_nonspeech": {
+    "accepted": 710,
+    "same": 369,
+    "other effects": 129,
+    "extra steps": 67,
+    "other order": 122,
+    "fewer steps": 23,
+    "percent different": 48.0,
+    "percent different, canonical": 35.2,
+    "runs matching the examples": 731,
+    "of these passed": 681
+   },
+   "detector_both": {
+    "accepted": 702,
+    "same": 364,
+    "other effects": 120,
+    "other order": 139,
+    "extra steps": 58,
+    "fewer steps": 21,
+    "percent different": 48.1,
+    "percent different, canonical": 33.0,
+    "runs matching the examples": 729,
+    "of these passed": 679
+   },
+   "exact_list": {
+    "accepted": 733,
+    "same": 410,
+    "other order": 188,
+    "extra steps": 52,
+    "other effects": 53,
+    "fewer steps": 30,
+    "percent different": 44.1,
+    "percent different, canonical": 26.2,
+    "runs matching the examples": 753,
+    "of these passed": 711
+   }
+  },
+  "by category": {
+   "singing": {
+    "no_list": 80.67,
+    "detector_speech": 77.67,
+    "detector_nonspeech": 82.0,
+    "detector_both": 81.67,
+    "exact_list": 83.67,
+    "true_structure": 89.0
+   },
+   "instruments": {
+    "no_list": 79.0,
+    "detector_speech": 70.67,
+    "detector_nonspeech": 79.67,
+    "detector_both": 78.67,
+    "exact_list": 80.33,
+    "true_structure": 97.0
+   },
+   "sound effects": {
+    "no_list": 68.0,
+    "detector_speech": 68.0,
+    "detector_nonspeech": 75.0,
+    "detector_both": 73.67,
+    "exact_list": 80.33,
+    "true_structure": 93.0
+   }
+  }
+ },
+ "random chains": {
+  "speech_test": {
+   "1": {
+    "drawn": 120,
+    "kept": 105,
+    "does nothing": 15,
+    "absorbed after refitting": 0
+   },
+   "2": {
+    "drawn": 160,
+    "kept": 114,
+    "does nothing": 26,
+    "absorbed after refitting": 20
+   },
+   "3": {
+    "drawn": 200,
+    "kept": 111,
+    "does nothing": 52,
+    "absorbed after refitting": 37
+   },
+   "4": {
+    "drawn": 340,
+    "kept": 105,
+    "does nothing": 133,
+    "absorbed after refitting": 102
+   },
+   "5": {
+    "drawn": 480,
+    "kept": 104,
+    "does nothing": 201,
+    "absorbed after refitting": 175
+   }
+  },
+  "speech_dev": {
+   "1": {
+    "drawn": 72,
+    "kept": 64,
+    "does nothing": 8,
+    "absorbed after refitting": 0
+   },
+   "2": {
+    "drawn": 144,
+    "kept": 99,
+    "does nothing": 33,
+    "absorbed after refitting": 12
+   },
+   "3": {
+    "drawn": 144,
+    "kept": 69,
+    "does nothing": 39,
+    "absorbed after refitting": 36
+   },
+   "4": {
+    "drawn": 216,
+    "kept": 73,
+    "does nothing": 79,
+    "absorbed after refitting": 64
+   },
+   "5": {
+    "drawn": 312,
+    "kept": 67,
+    "does nothing": 132,
+    "absorbed after refitting": 113
+   }
+  },
+  "nonspeech_test": {
+   "1": {
+    "drawn": 120,
+    "kept": 102,
+    "does nothing": 18,
+    "absorbed after refitting": 0
+   },
+   "2": {
+    "drawn": 120,
+    "kept": 72,
+    "does nothing": 31,
+    "absorbed after refitting": 17
+   },
+   "3": {
+    "drawn": 180,
+    "kept": 63,
+    "does nothing": 55,
+    "absorbed after refitting": 62
+   },
+   "4": {
+    "drawn": 320,
+    "kept": 68,
+    "does nothing": 179,
+    "absorbed after refitting": 73
+   },
+   "5": {
+    "drawn": 408,
+    "kept": 64,
+    "does nothing": 220,
+    "absorbed after refitting": 124
+   }
+  }
+ }
+}
