@@ -75,7 +75,6 @@ class Split:
                 for b in BUDGETS:
                     self.share[f"{m}@{b}"] = self.mean(rows, lambda r, b=b: r[f"pass_{b}"] == "1")
                 self.share[m] = self.share[f"{m}@{BUDGETS[-1]}"]
-                self.share[f"{m}, any seed"] = {i: float(v > 0) for i, v in self.share[m].items()}
         for m in LLMS:
             path = RES / name / f"{m}.csv"
             if path.exists():
@@ -211,8 +210,6 @@ def numbers():
              "gap closed": {m: s.gap_closed(m) for m in searches if m.startswith("detector")},
              "evaluations": {m: round(float(np.mean([float(r["evals"]) for r in s.runs[m]]))) for m in searches},
              "core-hours per seed": {m: round(sum(float(r["seconds"]) for r in s.runs[m]) / 3 / 3600) for m in searches},
-             "single fits of the true structure": [sum(r["passed"] == "1" for r in s.fits if r["seed"] == str(k))
-                                                   for k in range(5)],
              "lists": {m.removeprefix("detector_"): s.lists(m.removeprefix("detector_")) for m in searches
                        if m.startswith("detector")},
              "accepted programs": {m: s.accepted(m) for m in searches}}

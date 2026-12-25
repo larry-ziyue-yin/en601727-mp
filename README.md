@@ -97,7 +97,7 @@ A search takes 1.2 to 1.5 hours per task on one CPU core, so 500 tasks with one 
 
 To train a detector or make new tasks, see the first lines of `scripts/detector.py` and `scripts/make_tasks.py`. The probe of audio language models has three steps in `scripts/audio_lm/`: `prepare.py`, `ask.py` (needs a GPU) and `score.py`.
 
-**Reproducibility.** All seeds are fixed, and rendering with Pedalboard 0.9.26 gave identical samples on all our machines. The fits are identical bit for bit only between CPUs with the same vector instructions; the results here come from machines with AVX-512.
+**Reproducibility.** All seeds are fixed, and `environment.yml` pins the versions. On another machine, the fits can differ in the last digits.
 
 ## Layout
 

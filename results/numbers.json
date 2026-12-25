@@ -86,20 +86,6 @@
      406.7
     ]
    },
-   "no_list, any seed": {
-    "by_length": [
-     100.0,
-     100.0,
-     95.0,
-     81.0,
-     58.0
-    ],
-    "all": 434.0,
-    "ci": [
-     419.0,
-     448.0
-    ]
-   },
    "detector_speech@6750": {
     "by_length": [
      100.0,
@@ -182,20 +168,6 @@
     "ci": [
      394.7,
      424.7
-    ]
-   },
-   "detector_speech, any seed": {
-    "by_length": [
-     100.0,
-     100.0,
-     97.0,
-     86.0,
-     58.0
-    ],
-    "all": 441.0,
-    "ci": [
-     426.0,
-     455.0
     ]
    },
    "detector_both@6750": {
@@ -282,20 +254,6 @@
      428.0
     ]
    },
-   "detector_both, any seed": {
-    "by_length": [
-     100.0,
-     100.0,
-     98.0,
-     88.0,
-     60.0
-    ],
-    "all": 446.0,
-    "ci": [
-     432.0,
-     459.0
-    ]
-   },
    "exact_list@6750": {
     "by_length": [
      100.0,
@@ -378,20 +336,6 @@
     "ci": [
      412.0,
      440.0
-    ]
-   },
-   "exact_list, any seed": {
-    "by_length": [
-     100.0,
-     100.0,
-     98.0,
-     90.0,
-     66.0
-    ],
-    "all": 454.0,
-    "ci": [
-     441.0,
-     466.0
     ]
    },
    "llm_qwen35": {
@@ -681,13 +625,6 @@
    "detector_both": 593,
    "exact_list": 630
   },
-  "single fits of the true structure": [
-   351,
-   365,
-   365,
-   342,
-   360
-  ],
   "lists": {
    "speech": {
     "list size": 3.82,
@@ -1245,20 +1182,6 @@
      240.0
     ]
    },
-   "no_list, any seed": {
-    "by_length": [
-     60.0,
-     59.0,
-     58.0,
-     43.0,
-     33.0
-    ],
-    "all": 253.0,
-    "ci": [
-     241.0,
-     265.0
-    ]
-   },
    "detector_speech@6750": {
     "by_length": [
      59.0,
@@ -1341,20 +1264,6 @@
     "ci": [
      203.0,
      229.7
-    ]
-   },
-   "detector_speech, any seed": {
-    "by_length": [
-     60.0,
-     59.0,
-     58.0,
-     43.0,
-     25.0
-    ],
-    "all": 245.0,
-    "ci": [
-     232.0,
-     258.0
     ]
    },
    "detector_nonspeech@6750": {
@@ -1441,20 +1350,6 @@
      248.7
     ]
    },
-   "detector_nonspeech, any seed": {
-    "by_length": [
-     60.0,
-     58.0,
-     57.0,
-     52.0,
-     34.0
-    ],
-    "all": 261.0,
-    "ci": [
-     249.0,
-     272.0
-    ]
-   },
    "detector_both@6750": {
     "by_length": [
      60.0,
@@ -1539,20 +1434,6 @@
      246.0
     ]
    },
-   "detector_both, any seed": {
-    "by_length": [
-     60.0,
-     58.0,
-     57.0,
-     51.0,
-     32.0
-    ],
-    "all": 258.0,
-    "ci": [
-     246.0,
-     270.0
-    ]
-   },
    "exact_list@6750": {
     "by_length": [
      60.0,
@@ -1635,20 +1516,6 @@
     "ci": [
      233.0,
      255.3
-    ]
-   },
-   "exact_list, any seed": {
-    "by_length": [
-     60.0,
-     60.0,
-     60.0,
-     52.0,
-     39.0
-    ],
-    "all": 271.0,
-    "ci": [
-     261.0,
-     280.0
     ]
    },
    "true_structure": {
@@ -1839,13 +1706,6 @@
    "detector_both": 360,
    "exact_list": 367
   },
-  "single fits of the true structure": [
-   219,
-   220,
-   215,
-   215,
-   209
-  ],
   "lists": {
    "speech": {
     "list size": 4.4,
